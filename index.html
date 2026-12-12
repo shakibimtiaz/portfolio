@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shakib Imtiaz | Flutter Developer</title>
+  <meta name="description" content="Shakib Imtiaz is a Flutter developer in Dhaka, Bangladesh, building offline-first, production-grade mobile apps with on-device AI, Bluetooth hardware integration and clean architecture." />
+  <meta name="theme-color" content="#0b1020" />
+  <meta property="og:title" content="Shakib Imtiaz | Flutter Developer" />
+  <meta property="og:description" content="Offline-first Flutter apps, on-device face recognition and liveness detection, and apps shipped to Google Play and the App Store." />
+  <meta property="og:image" content="assets/img/shakib.png" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#home" class="nav__logo" aria-label="Shakib Imtiaz, home">
+        <span class="nav__logo-mark">SI</span><span class="nav__logo-text">Shakib Imtiaz</span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__menu" id="navMenu" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#activities">Activities</a>
+        <a href="#posts">Posts</a>
+        <a href="#contact" class="btn btn--sm btn--primary">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__text reveal">
+          <p class="eyebrow"><span class="dot"></span> Open to new opportunities</p>
+          <h1 class="hero__title">Hi, I'm <span class="gradient-text">Shakib Imtiaz</span></h1>
+          <p class="hero__role mono">
+            <span class="prompt">&gt;</span> <span id="typed">Flutter Developer</span><span class="caret" aria-hidden="true"></span>
+          </p>
+          <p class="hero__lead">
+            I build production-grade mobile apps that keep working when the network doesn't.
+            Offline-first systems, on-device face recognition and liveness detection, Bluetooth hardware integration,
+            and apps I've shipped to Google Play and the App Store.
+          </p>
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary">View my work</a>
+            <a href="assets/docs/Shakib_Imtiaz_CV.pdf" class="btn btn--ghost" download>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
+              Download CV
+            </a>
+          </div>
+          <ul class="hero__meta">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              Dhaka, Bangladesh
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+              Flutter Developer @ AkijBashir Group
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__photo reveal">
+          <div class="photo-frame">
+            <img src="assets/img/shakib.png" alt="Portrait of Shakib Imtiaz" width="300" height="300" />
+          </div>
+          <div class="float-chip float-chip--1"><span>📱</span> Flutter &amp; Dart</div>
+          <div class="float-chip float-chip--2"><span>🧠</span> On-device AI</div>
+          <div class="float-chip float-chip--3"><span>📶</span> Offline-first</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__kicker mono">01 / about</p>
+          <h2 class="section__title">About me</h2>
+        </div>
+        <div class="about">
+          <div class="about__text reveal">
+            <p>
+              I'm a Flutter developer with a <strong>B.Sc. in Computer Science &amp; Engineering</strong> from Green University of Bangladesh.
+              I take apps through the whole cycle: turning business requirements into an architecture, then building, testing,
+              and shipping to the App Store and Google Play.
+            </p>
+            <p>
+              At <strong>AkijBashir Group</strong> I designed and deployed <strong>Tea Leaf</strong>, an offline-first attendance and
+              leaf-weighing system that is now running on four tea estates. It identifies workers with on-device face recognition
+              and liveness detection, reads Bluetooth crane scales, and syncs to the server whenever the phone gets a connection.
+            </p>
+            <p>
+              I care about clean architecture (BLoC, Riverpod, SOLID), real testing, and making apps feel smooth on modest hardware.
+              I've also led small teams, set up Git workflows and code review, and mentored junior engineers.
+            </p>
+          </div>
+          <div class="stats reveal">
+            <div class="stat"><span class="stat__num" data-count="2.5" data-suffix="+">0</span><span class="stat__label">Years building production apps</span></div>
+            <div class="stat"><span class="stat__num" data-count="4" data-suffix="">0</span><span class="stat__label">Tea estates running Tea Leaf</span></div>
+            <div class="stat"><span class="stat__num" data-count="5" data-suffix="+">0</span><span class="stat__label">Cross-platform apps delivered as team lead</span></div>
+            <div class="stat"><span class="stat__num" data-count="40" data-suffix="%">0</span><span class="stat__label">Faster team velocity after new workflows</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__kicker mono">02 / experience</p>
+          <h2 class="section__title">Where I've worked</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="job reveal">
+            <div class="job__logo"><img src="assets/img/logos/akijbashir.png" alt="AkijBashir Group logo" loading="lazy" /></div>
+            <div class="job__card">
+              <div class="job__head">
+                <div>
+                  <h3 class="job__role">Flutter Developer</h3>
+                  <p class="job__company">AkijBashir Group <span class="badge badge--live">Current</span></p>
+                </div>
+                <p class="job__date mono">Oct 2025 – Present<br /><span>Dhaka, Bangladesh</span></p>
+              </div>
+              <ul class="job__list">
+                <li>Own the full SDLC of enterprise mobile apps, turning complex business requirements into scalable, production-ready Flutter solutions.</li>
+                <li>Designed and deployed <a href="#tealeaf">Tea Leaf</a>, an offline-first attendance and leaf-weighing system now live on <strong>4 tea estates</strong>. It integrates Bluetooth weighing scales, face recognition with liveness detection, and SQLite storage with background sync.</li>
+                <li>Built internal HR and field force management apps with geo-fencing, device binding and real-time tracking, using BLoC and Riverpod.</li>
+                <li>Integrated secure REST APIs and local caching, which made the apps more responsive and <strong>cut network data use by 25%</strong>.</li>
+                <li>Wrote unit and widget tests that substantially cut post-release crash rates for App Store and Google Play releases.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="job reveal">
+            <div class="job__logo"><img src="assets/img/logos/softvence.png" alt="Softvence Agency logo" loading="lazy" /></div>
+            <div class="job__card">
+              <div class="job__head">
+                <div>
+                  <h3 class="job__role">Flutter Developer</h3>
+                  <p class="job__company">Softvence Agency</p>
+                </div>
+                <p class="job__date mono">Apr 2025 – Sep 2025<br /><span>Dhaka, Bangladesh</span></p>
+              </div>
+              <ul class="job__list">
+                <li>Led an agile team that designed, tested and deployed <strong>5+ high-performance cross-platform apps</strong> under tight client deadlines.</li>
+                <li>Designed clean, responsive UIs and modular architectures with Riverpod and GetX, keeping codebases maintainable and state easy to track.</li>
+                <li>Built real-time features, including push notifications with Firebase Cloud Messaging and complex REST API integrations.</li>
+                <li>Set up strict Git workflows and code review guidelines, and mentored junior engineers on OOP, <strong>raising team velocity by 40%</strong>.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="job reveal">
+            <div class="job__logo"><img src="assets/img/logos/smtechnology.png" alt="SM Technology logo" loading="lazy" /></div>
+            <div class="job__card">
+              <div class="job__head">
+                <div>
+                  <h3 class="job__role">Junior Flutter Developer</h3>
+                  <p class="job__company">SM Technology</p>
+                </div>
+                <p class="job__date mono">Sep 2024 – Apr 2025<br /><span>Dhaka, Bangladesh</span></p>
+              </div>
+              <ul class="job__list">
+                <li>Developed, optimised and published several commercial Flutter apps on iOS and Android, with a focus on memory use and smooth UI.</li>
+                <li>Built a modular library of reusable UI widgets that <strong>shortened development cycles by 30%</strong>.</li>
+                <li>Implemented secure OAuth2 authentication and encrypted local storage to protect user profiles and app data.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="job reveal">
+            <div class="job__logo"><img src="assets/img/logos/monico.png" alt="Monico Technologies logo" loading="lazy" /></div>
+            <div class="job__card">
+              <div class="job__head">
+                <div>
+                  <h3 class="job__role">Software Engineer</h3>
+                  <p class="job__company">Monico Technologies Ltd.</p>
+                </div>
+                <p class="job__date mono">May 2024 – Aug 2024<br /><span>Dhaka, Bangladesh</span></p>
+              </div>
+              <ul class="job__list">
+                <li>Contributed to full-stack work across web and mobile, including system design, architecture modelling and database planning.</li>
+                <li>Worked closely with QA to run automated test scripts and debug cross-platform edge cases before release sprints.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__kicker mono">03 / projects</p>
+          <h2 class="section__title">Apps I've shipped</h2>
+        </div>
+
+        <div class="projects">
+          <!-- Featured: Tea Leaf -->
+          <article class="project project--featured reveal" id="tealeaf">
+            <div class="project__top">
+              <div class="project__icon project__icon--e" aria-hidden="true">🍃</div>
+              <div class="project__badges">
+                <span class="badge badge--live">Live on 4 tea estates</span>
+                <span class="store">Android</span>
+              </div>
+            </div>
+            <h3 class="project__name">Tea Leaf: face-verified attendance that works offline</h3>
+            <p class="project__desc">
+              An Android app for tea-garden supervisors. It identifies each worker by face, confirms the face belongs to a live person
+              rather than a photo or a screen, records the plucked leaf weight from a Bluetooth crane scale, and stores everything offline
+              until the phone can sync.
+            </p>
+
+            <div class="case__highlights">
+              <div class="hl">
+                <div class="hl__icon" aria-hidden="true">🧑‍💼</div>
+                <h4>Face recognition on the device</h4>
+                <p>ML Kit detects the face, five-point alignment produces a 112×112 crop, and <strong>MobileFaceNet</strong> (TFLite) turns it into a 192-number embedding. A match needs a cosine similarity of at least 0.65, a clear margin over the next-closest person, and agreement across 3 frames in a row.</p>
+              </div>
+              <div class="hl">
+                <div class="hl__icon" aria-hidden="true">🛡️</div>
+                <h4>Liveness detection</h4>
+                <p>Two <strong>MiniFASNet</strong> anti-spoofing models look at the face at two zoom levels to catch paper edges, moiré, glare and screens, with no action needed from the worker. A blink check covers poor field lighting, and printed photos and phone videos are rejected.</p>
+              </div>
+              <div class="hl">
+                <div class="hl__icon" aria-hidden="true">📴</div>
+                <h4>Fully offline</h4>
+                <p>All lookup data, employees, face embeddings and attendance live in a 15-table <strong>SQLite</strong> database. Supervisors can work all day without a signal. When the phone is back online, records sync one at a time, oldest first, and nothing is lost if the connection drops partway.</p>
+              </div>
+              <div class="hl">
+                <div class="hl__icon" aria-hidden="true">⚖️</div>
+                <h4>Bluetooth crane scale</h4>
+                <p>The app reads live weight over <strong>Bluetooth Classic (SPP)</strong> from a 200 kg crane scale. I patched the plugin to connect off the main thread and fall back from a secure socket to an insecure one to RFCOMM channel 1, which made it work with cheap scale modules. The parser also handles readings split across packets.</p>
+              </div>
+            </div>
+
+            <div class="pipeline" aria-label="Tea Leaf processing pipeline">
+              <p class="pipeline__title mono">// what happens on every camera frame</p>
+              <ol class="pipeline__steps">
+                <li><span>Camera frame</span><small>NV21 stream</small></li>
+                <li><span>ML Kit detection</span><small>landmarks · tracking</small></li>
+                <li class="split">
+                  <div><span>Recognition</span><small>MobileFaceNet → 192-d</small></div>
+                  <div><span>Liveness</span><small>MiniFASNet ×2 + blink</small></div>
+                </li>
+                <li><span>Matched &amp; live</span><small>attendance form</small></li>
+                <li><span>SQLite</span><small>Synced = 'No'</small></li>
+                <li><span>Background sync</span><small>REST · Bearer token</small></li>
+              </ol>
+            </div>
+
+            <div class="case__footer">
+              <ul class="tags tags--sm">
+                <li>Flutter</li><li>GetX</li><li>TFLite</li><li>MobileFaceNet</li><li>MiniFASNet</li><li>Google ML Kit</li>
+                <li>SQLite</li><li>Bluetooth Classic</li><li>REST</li><li>PDF &amp; Excel reports</li>
+              </ul>
+              <a href="https://app.box.com/s/24ku444zzfw8i2t6wrybnttj003o5gbf" target="_blank" rel="noopener" class="btn btn--primary btn--sm">
+                Download the app
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__top">
+              <div class="project__icon project__icon--a" aria-hidden="true">🎙️</div>
+              <span class="store store--play">Google Play</span>
+            </div>
+            <h3 class="project__name">Inprep</h3>
+            <p class="project__desc">An AI-powered mock video interview app. Users record interview answers and get analytical feedback from a custom machine learning backend.</p>
+            <ul class="project__points">
+              <li>Clean Architecture with Getx for clear separation of concerns</li>
+              <li>Multipart video upload streams to a custom ML backend</li>
+              <li>Local persistence for multi-step interview sessions without network lag</li>
+              <li>Maintained in production using crash reports and analytics</li>
+            </ul>
+            <ul class="tags tags--sm"><li>Flutter</li><li>Getx</li><li>Next.js</li><li>PostgreSQL</li><li>Custom AI</li></ul>
+            <a class="project__link" href="https://play.google.com/store/apps/details?id=com.inprep_ai" target="_blank" rel="noopener">View on Google Play →</a>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__top">
+              <div class="project__icon project__icon--b" aria-hidden="true">🏆</div>
+              <span class="store store--apple">App Store</span>
+            </div>
+            <h3 class="project__name">Full Send Sports AI</h3>
+            <p class="project__desc">A data-heavy sports analytics platform that shows predictive analytics and detailed statistics for live team events.</p>
+            <ul class="project__points">
+              <li>Getx handles fast-changing state and frequent UI updates</li>
+              <li>Local state caching and reactive data feeds</li>
+              <li>Customisable dashboards that hold a steady 60 FPS</li>
+              <li>Passed Apple's App Store review and is live</li>
+            </ul>
+            <ul class="tags tags--sm"><li>Flutter</li><li>Getx</li><li>Next.js</li><li>PostgreSQL</li><li>Custom AI</li></ul>
+            <span class="project__link project__link--muted">Available on the Apple App Store</span>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__top">
+              <div class="project__icon project__icon--c" aria-hidden="true">📍</div>
+              <span class="store store--play">Google Play</span>
+            </div>
+            <h3 class="project__name">Syncora</h3>
+            <p class="project__desc">An enterprise app for AkijBashir Group that brings HR and field force management into one place for employees and managers.</p>
+            <ul class="project__points">
+              <li>Geo-fenced attendance and real-time location tracking</li>
+              <li>Device binding for secure, one-device-per-user access</li>
+              <li>Getx state management</li>
+              <li>Secure REST APIs with local caching</li>
+            </ul>
+            <ul class="tags tags--sm"><li>Flutter</li><li>Getx</li><li>Geo-fencing</li><li>REST</li></ul>
+            <a class="project__link" href="https://play.google.com/store/apps/details?id=com.syncora.akijbashir" target="_blank" rel="noopener">View on Google Play →</a>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__top">
+              <div class="project__icon project__icon--d" aria-hidden="true">🧱</div>
+              <span class="store store--play">Google Play</span>
+            </div>
+            <h3 class="project__name">Tiles Aponjon</h3>
+            <p class="project__desc">An AkijBashir Group app for the tiles business that connects customers and partners with the product range and services.</p>
+            <ul class="project__points">
+              <li>Production Flutter app published on Google Play</li>
+              <li>Responsive, reusable UI components</li>
+              <li>Secure API integration with local caching</li>
+            </ul>
+            <ul class="tags tags--sm"><li>Flutter</li><li>Dart</li><li>REST</li></ul>
+            <a class="project__link" href="https://play.google.com/store/apps/details?id=com.akijbashir.tilesaponjon" target="_blank" rel="noopener">View on Google Play →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__kicker mono">04 / skills</p>
+          <h2 class="section__title">Technical skills</h2>
+        </div>
+        <div class="skills">
+          <div class="skill reveal">
+            <h3>📱 Mobile development</h3>
+            <ul class="tags"><li>Flutter</li><li>Dart</li><li>Android SDK</li><li>MethodChannels</li><li>Gradle</li><li>CocoaPods</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h3>🔄 State management &amp; DI</h3>
+            <ul class="tags"><li>BLoC</li><li>Riverpod</li><li>GetX</li><li>Provider</li><li>GetIt</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h3>🏛️ Architecture &amp; testing</h3>
+            <ul class="tags"><li>Clean Architecture</li><li>MVVM</li><li>SOLID</li><li>TDD</li><li>Unit tests</li><li>Widget tests</li><li>Integration tests</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h3>🔌 Backend &amp; APIs</h3>
+            <ul class="tags"><li>REST</li><li>GraphQL</li><li>Firebase Auth</li><li>Firestore</li><li>FCM</li><li>Firebase Storage</li><li>Go</li><li>SQLite</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h3>🚀 CI/CD &amp; automation</h3>
+            <ul class="tags"><li>Codemagic</li><li>GitHub Actions</li><li>Fastlane</li><li>Google Play Console</li><li>App Store Connect</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h3>🧰 Version control &amp; tools</h3>
+            <ul class="tags"><li>Git</li><li>GitHub</li><li>GitLab</li><li>Bitbucket</li><li>Jira</li><li>Postman</li><li>Agile/Scrum</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h3>🤖 On-device AI</h3>
+            <ul class="tags"><li>TensorFlow Lite</li><li>Google ML Kit</li><li>Face recognition</li><li>Liveness detection</li><li>Deep learning</li></ul>
+          </div>
+          <div class="skill reveal">
+            <h3>🌐 Web</h3>
+            <ul class="tags"><li>JavaScript</li><li>Next.js</li><li>React</li><li>HTML5</li><li>CSS3</li><li>Responsive design</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION & RESEARCH ============ -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__kicker mono">05 / education &amp; research</p>
+          <h2 class="section__title">Education and research</h2>
+        </div>
+        <div class="edu">
+          <article class="edu__card reveal">
+            <div class="edu__icon" aria-hidden="true">🎓</div>
+            <p class="edu__date mono">Jul 2020 – Sep 2024</p>
+            <h3>B.Sc. in Computer Science &amp; Engineering</h3>
+            <p class="edu__org">Green University of Bangladesh · Dhaka</p>
+            <p class="edu__text"><strong>Relevant coursework:</strong> Data Structures, Algorithms, Software Engineering, Database Management, Mobile Computing.</p>
+          </article>
+          <article class="edu__card reveal">
+            <div class="edu__icon" aria-hidden="true">📄</div>
+            <p class="edu__date mono">2024 · Publication</p>
+            <h3>FasNet: An Advanced Deep Learning Model for Liver Tumor Segmentation</h3>
+            <p class="edu__org">Research &amp; Publications</p>
+            <ul class="edu__list">
+              <li>Published research on medical image segmentation with deep learning.</li>
+              <li>Developed a new neural network architecture for accurate liver tumor detection.</li>
+            </ul>
+            <a class="edu__link" href="https://ieeexplore.ieee.org/document/10950900" target="_blank" rel="noopener">
+              Read on IEEE Xplore
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ACTIVITIES ============ -->
+    <section class="section section--alt" id="activities">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__kicker mono">06 / leadership</p>
+          <h2 class="section__title">Leadership and extracurricular activities</h2>
+        </div>
+        <div class="activities">
+          <article class="activity reveal">
+            <div class="activity__icon" aria-hidden="true">💻</div>
+            <div>
+              <h3>Vice President (Technical)</h3>
+              <p class="activity__org">Green University Computer Club</p>
+              <ul>
+                <li>Organised technical workshops and coding competitions for <strong>200+ students</strong>.</li>
+                <li>Led initiatives to build software development and problem-solving skills among students.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="activity reveal">
+            <div class="activity__icon" aria-hidden="true">🏅</div>
+            <div>
+              <h3>Volunteer</h3>
+              <p class="activity__org">ICPC (International Collegiate Programming Contest)</p>
+              <ul>
+                <li>Helped organise regional programming competitions and coordinated participants.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="activity reveal">
+            <div class="activity__icon" aria-hidden="true">🔬</div>
+            <div>
+              <h3>Volunteer</h3>
+              <p class="activity__org">STI 4.0 (Science, Technology &amp; Innovation)</p>
+              <ul>
+                <li>Contributed to technology awareness programmes and community outreach.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ POSTS / BLOG ============ -->
+    <section class="section" id="posts">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__kicker mono">07 / posts</p>
+          <h2 class="section__title">Posts and moments</h2>
+          <p class="section__sub">Engineering notes, launches, workshops and the communities I've been part of.</p>
+        </div>
+        <div class="filters reveal" role="group" aria-label="Filter posts">
+          <button class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" data-filter="engineering" aria-pressed="false">Engineering</button>
+          <button class="filter" data-filter="career" aria-pressed="false">Career</button>
+          <button class="filter" data-filter="speaking" aria-pressed="false">Speaking &amp; hosting</button>
+          <button class="filter" data-filter="community" aria-pressed="false">Community</button>
+        </div>
+        <div class="posts" id="postGrid"></div>
+        <div class="posts__more" id="postsMore" hidden>
+          <button class="btn btn--ghost" id="postsMoreBtn" aria-controls="postGrid" aria-expanded="false">See all posts</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Post viewer -->
+    <dialog class="post-modal" id="postModal" aria-labelledby="postModalTitle">
+      <button class="post-modal__close" id="postModalClose" aria-label="Close post">✕</button>
+      <div class="post-modal__media">
+        <img id="postModalImg" src="" alt="" />
+        <button class="post-modal__nav post-modal__nav--prev" id="postPrev" aria-label="Previous photo">‹</button>
+        <button class="post-modal__nav post-modal__nav--next" id="postNext" aria-label="Next photo">›</button>
+        <div class="post-modal__thumbs" id="postThumbs"></div>
+      </div>
+      <div class="post-modal__content">
+        <p class="post-modal__meta mono" id="postModalMeta"></p>
+        <h3 class="post-modal__title" id="postModalTitle"></h3>
+        <div class="post-modal__body" id="postModalBody"></div>
+      </div>
+    </dialog>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--alt" id="contact">
+      <div class="container">
+        <div class="contact reveal">
+          <p class="section__kicker mono">08 / contact</p>
+          <h2 class="contact__title">Let's build something that works everywhere, even offline.</h2>
+          <p class="contact__sub">If you have a role, a project or just a question, I'll reply to your email.</p>
+          <div class="contact__actions">
+            <a href="mailto:shakib.cse.gub@gmail.com" class="btn btn--primary btn--lg">Say hello</a>
+            <a href="assets/docs/Shakib_Imtiaz_CV.pdf" class="btn btn--ghost btn--lg" download>Download CV</a>
+          </div>
+          <ul class="contact__list">
+            <li>
+              <a href="mailto:shakib.cse.gub@gmail.com">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+                shakib.cse.gub@gmail.com
+              </a>
+            </li>
+            <li>
+              <a href="tel:+8801986559703">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+                +880 1986-559703
+              </a>
+            </li>
+            <li>
+              <!-- TODO: replace with your LinkedIn profile URL -->
+              <a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                LinkedIn
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Shakib Imtiaz. Built with care in Dhaka.</p>
+      <a href="#home" class="footer__top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/posts.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
