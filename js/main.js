@@ -229,7 +229,7 @@
     "Flutter Developer",
     "Offline-first app engineer",
     "On-device AI for mobile",
-    "Clean Architecture · BLoC · Riverpod",
+    "State management · GetX · Riverpod · Provider",
   ];
   if (!reduceMotion && typed) {
     let r = 0, i = roles[0].length, deleting = true;

@@ -13,7 +13,7 @@ window.POSTS = [
     title: "Offline-first face authentication and anti-spoofing in Flutter",
     date: "",
     excerpt:
-      "A look under the hood at the per-frame pipeline behind Tea Leaf: ML Kit detection, MobileFaceNet recognition and MiniFASNet liveness, all running offline on the phone.",
+      "A look under the hood at the per-frame pipeline behind an offline attendance app: ML Kit detection, MobileFaceNet recognition and MiniFASNet liveness, all running offline on the phone.",
     images: [{ src: "assets/img/posts/face-auth-pipeline.png", alt: "Flowchart of the per-frame face recognition and liveness pipeline", fit: "contain" }],
     body: `
       <p>In remote field environments, workforce attendance systems need to be fast, completely offline capable, and resilient against spoofing, such as someone holding up a printed photo or a phone screen.</p>
