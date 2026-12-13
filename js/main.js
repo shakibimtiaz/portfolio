@@ -7,6 +7,7 @@
     career: "Career",
     speaking: "Speaking & hosting",
     community: "Community",
+    creative: "Creative",
   };
   const posts = window.POSTS || [];
   const grid = document.getElementById("postGrid");
@@ -16,7 +17,9 @@
     grid.innerHTML = posts
       .map((p, i) => {
         const cover = p.images[0];
-        const count = p.images.length > 1 ? `<span class="post__count">📷 ${p.images.length}</span>` : "";
+        const count = p.video
+          ? `<span class="post__count">▶ Video</span>`
+          : p.images.length > 1 ? `<span class="post__count">📷 ${p.images.length}</span>` : "";
         const date = p.date ? `<span>· ${esc(p.date)}</span>` : "";
         return `
           <button class="post reveal" data-index="${i}" data-category="${p.category}" aria-haspopup="dialog">
@@ -90,6 +93,9 @@
     const next = document.getElementById("postNext");
     let current = null, photo = 0;
 
+    const mMedia = modal.querySelector(".post-modal__media");
+    const clearVideo = () => mMedia.querySelector("iframe")?.remove();
+
     const showPhoto = (n) => {
       const imgs = current.images;
       photo = (n + imgs.length) % imgs.length;
@@ -111,7 +117,19 @@
         ? current.images.map((im, k) => `<button aria-label="Photo ${k + 1}"><img src="${im.src}" alt="" /></button>`).join("")
         : "";
       mThumbs.querySelectorAll("button").forEach((b, k) => b.addEventListener("click", () => showPhoto(k)));
-      showPhoto(0);
+      clearVideo();
+      mImg.hidden = Boolean(current.video);
+      if (current.video) {
+        const f = document.createElement("iframe");
+        f.src = `https://www.youtube-nocookie.com/embed/${current.video}?rel=0`;
+        f.title = current.title;
+        f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+        f.allowFullscreen = true;
+        f.referrerPolicy = "strict-origin-when-cross-origin";
+        mMedia.prepend(f);
+      } else {
+        showPhoto(0);
+      }
       modal.showModal();
       document.body.classList.add("modal-open");
       modal.querySelector(".post-modal__content").scrollTop = 0;
@@ -125,7 +143,7 @@
     next.addEventListener("click", () => showPhoto(photo + 1));
     document.getElementById("postModalClose").addEventListener("click", () => modal.close());
     modal.addEventListener("click", (e) => { if (e.target === modal) modal.close(); });
-    modal.addEventListener("close", () => document.body.classList.remove("modal-open"));
+    modal.addEventListener("close", () => { clearVideo(); document.body.classList.remove("modal-open"); });
     modal.addEventListener("keydown", (e) => {
       if (!current || current.images.length < 2) return;
       if (e.key === "ArrowLeft") showPhoto(photo - 1);

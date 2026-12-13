@@ -374,6 +374,7 @@ strong { color: #fff; font-weight: 600; }
 .post-modal__media { position: relative; background: #05080f; display: flex; flex-direction: column; min-height: 0; }
 .post-modal__media > img { flex: 1; width: 100%; min-height: 0; max-height: calc(100vh - 8rem); object-fit: contain; }
 .post-modal__media > img.contain { background: #fff; }
+.post-modal__media > iframe { width: 100%; aspect-ratio: 16 / 9; height: auto; margin: auto 0; border: 0; display: block; }
 .post-modal__thumbs { display: flex; gap: .5rem; padding: .7rem; overflow-x: auto; }
 .post-modal__thumbs:empty { display: none; }
 .post-modal__thumbs button { flex: 0 0 64px; height: 48px; padding: 0; border-radius: 8px; overflow: hidden; border: 2px solid transparent; cursor: pointer; opacity: .55; background: none; }

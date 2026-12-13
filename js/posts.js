@@ -100,6 +100,19 @@ window.POSTS = [
     `,
   },
   {
+    id: "sylhet-film",
+    category: "creative",
+    title: "Lost in the Green Hills of Sylhet",
+    date: "",
+    excerpt: "A short travel film I shot and edited, wandering through the tea gardens and green hills of Sylhet.",
+    video: "jNVEiJe8PwQ",
+    images: [{ src: "https://i.ytimg.com/vi/jNVEiJe8PwQ/hqdefault.jpg", alt: "Green hills of Sylhet, video thumbnail" }],
+    body: `
+      <p>Away from the screen for a bit: a short film I shot and edited myself, capturing the green hills and calm of Sylhet. 🌿</p>
+      <p><a href="https://youtu.be/jNVEiJe8PwQ" target="_blank" rel="noopener">Watch on YouTube →</a></p>
+    `,
+  },
+  {
     id: "orientation-fall-2022",
     category: "speaking",
     title: "Hosting the CSE Fresher's Orientation, Fall 2022",
