@@ -110,7 +110,8 @@ strong { color: #fff; font-weight: 600; }
 .nav__toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
 /* ---------- Hero ---------- */
-.hero { position: relative; min-height: 100vh; display: flex; align-items: center; padding: 110px 0 70px; overflow: hidden; }
+.hero { position: relative; display: flex; align-items: center; padding: 130px 0 40px; overflow: hidden; }
+#about { padding-top: 70px; }
 .hero__glow {
   position: absolute; inset: -20% -10% auto auto; width: 70vw; height: 70vw; max-width: 900px; max-height: 900px;
   background: radial-gradient(closest-side, rgba(56, 189, 248, .18), transparent 70%),
